@@ -15,4 +15,4 @@ npm run dev
 \`\`\`
 
 ## 📸 Preview
-![preview](./preview.gif)
+<video src="./preview.webm" autoplay loop muted playsinline width="800"></video>
