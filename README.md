@@ -9,10 +9,10 @@ Dashboard de criptomoedas em tempo real feito com React + Vite + Tailwind, utili
 - Layout responsivo para mobile
 
 ## 🚀 Rodando localmente
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ## 📸 Preview
-<video src="./preview.webm" autoplay loop muted playsinline width="800"></video>
+![Preview](./preview.gif)
